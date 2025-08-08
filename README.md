@@ -37,4 +37,4 @@ This repository contains a Power BI dashboard and the dataset used to analyze sa
 - Useful for regional managers or analysts to drill down into their zone's performance.
 
 ## Superstore Sales Dashboard
-- <a href="https://github.com/Shifanaks/Superstore-Sales-Dashboard-PowerBI-/blob/main/Superstore%20Sales.pdf">Dataset</a>
+- <a href="https://github.com/Shifanaks/Superstore-Sales-Dashboard-PowerBI-/blob/main/Superstore%20Sales.pdf">Dashboard</a>
